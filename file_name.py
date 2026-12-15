@@ -1,2 +1,2 @@
-def file_name_test()
-  print('OK')
+def file_name_test():
+    print('OK')
